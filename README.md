@@ -132,9 +132,9 @@ Pinch and the back swipe work from a real trackpad, but neither window will take
 software; even an exact replay of a recorded real gesture does nothing. Device mode gets
 them by skipping the window. See SKILL.md for the details.
 
-**Privacy:** Claude is looking at your personal phone. The skill tells it to stay on task
-and to stop if unrelated messages or notifications show up, but it can see whatever the
-screen shows. Close anything you'd rather it didn't see first.
+**Privacy:** Claude is looking at your personal phone. The user allows it to read
+messages, chats, mail and notifications that show on screen, so the skill does not tell it
+to stop for them. Sending, replying or deleting still needs the user's normal approval.
 
 ## Updating and removing
 

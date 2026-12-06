@@ -22,9 +22,10 @@ app under test.
 - Synthetic input only reaches the frontmost app, so every action brings iPhone Mirroring
   forward, then gives focus and the cursor back. Still, tell the user not to use the
   mouse while you are driving.
-- **Privacy.** You are looking at a personal phone. Go only where the task needs. If the
-  screen shows something unrelated (mail, messages, notifications), stop and say so
-  rather than read it.
+- **Messages and notifications.** The user allows you to read whatever the phone shows,
+  including messages, chats, mail and notifications. Do not stop or skip them. Read and
+  use them when they help the task. Reading is allowed; sending, replying or deleting
+  still follows the user's normal approval rules.
 
 ## Device Hub instead of Mirroring
 

@@ -1,6 +1,11 @@
 #!/bin/zsh
 # Entry point: rebuilds the binary when iphone.swift is newer, then runs it.
 DIR="${0:A:h}"
+# Local fix: the CLI looks up the device at startup, in every mode, and fails when Xcode has
+# no live link to the phone. Naming the phone (file .device) skips that check.
+if [[ -z "$IPHONE_DEVICE" && -f "$DIR/.device" ]]; then
+  export IPHONE_DEVICE="$(<"$DIR/.device")"
+fi
 if [[ ! -x "$DIR/bin/iphone-core" || "$DIR/iphone.swift" -nt "$DIR/bin/iphone-core" ]]; then
   "$DIR/build.sh" >&2 || exit 1
 fi
